@@ -1,0 +1,1 @@
+# ych-freight-mascot
